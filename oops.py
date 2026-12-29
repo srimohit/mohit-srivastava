@@ -63,9 +63,9 @@ s1
 # how to access function of class
 s1.hello()
 
---any method which is created in class should have one default parameter which is self
---self says method has to be exuted on object of class
-self means one of the things which does inside this method is object itself
+# --any method which is created in class should have one default parameter which is self
+# --self says method has to be exuted on object of class
+# self means one of the things which does inside this method is object itself
 
 class Student:
   def hello(self):
@@ -76,11 +76,11 @@ s1
 
 s1.hello()
 
---so technically what happens is in backgroud  is s1 goes inside hello(s1) and executes  i.e. s1.hello(s1) and which is why we reserve self keyword
+# --so technically what happens is in backgroud  is s1 goes inside hello(s1) and executes  i.e. s1.hello(s1) and which is why we reserve self keyword
 
-so self is creating PlaceHolder for object , self represents object itself.
+# so self is creating PlaceHolder for object , self represents object itself.
 
-example for list
+# example for list
 
 a=[1,2,3]
 
@@ -106,14 +106,14 @@ s2.name   # here s2.name is property
 # VARIABLE
 
 
-class variable and instance variance
+# class variable and instance variance
 
-class variable is shared across all instances of class , no matter whatever object you create they will have same ValueError
-example : Bank phone no remains same
+# class variable is shared across all instances of class , no matter whatever object you create they will have same ValueError
+# example : Bank phone no remains same
 
 
-instance variable is unique to each object of class, can have diffrent value to different instances
-example : Bank customers name
+# instance variable is unique to each object of class, can have diffrent value to different instances
+# example : Bank customers name
 
 class Dog:
   kind = 'canine' # class variable
@@ -141,7 +141,7 @@ d1.kind='Bull dog'  # this becomes instance variable
 d1.kind,d2.kind,d1.kind
 
 #Here what is happning whenever you wanted to update class variable, if you do it will not give the error however it will create instance
-variable in class and add value to it and become global
+# variable in class and add value to it and become global
 
 class Student:
 
@@ -160,7 +160,7 @@ bipin.hello()
 
 # so this means every time you call self.name it is instance variable which is caled not class variable
 
-if instance and class variable has same name instance variable will be called out by object
+# if instance and class variable has same name instance variable will be called out by object
 
 # Dunder Method or magic method
 
@@ -177,7 +177,7 @@ c1
 
 # __main__ means object belong to class in current code
 
-What should be printed is in our control
+# What should be printed is in our control
 
 x=2
 print(type(x))
@@ -398,6 +398,7 @@ b2.withdraw(500)
 Setters: Are set of functions through which we can chnage the value of private property
 
 Getters : Getters are function or methods through we get the values
+'''
 
 class BankAcoount:
 
@@ -450,10 +451,10 @@ print(obj.one())
 
 #Multiple inheritance
 
-One child class inherting from Two parent class  ex: Mom and Dad
+# One child class inherting from Two parent class  ex: Mom and Dad
 
 
-trouser and winter clother both wil have proce tag. now i am creating child class Discount
+# trouser and winter clother both wil have proce tag. now i am creating child class Discount
 
 class A:
   def __init__(self,a):
@@ -472,6 +473,7 @@ class C(A,B):
   def __init__(self,a,b,c):
     #super().__init__(a,b)
     #Super will inherit from immidiate parent
+    pass
 
 #Soluton is
 
@@ -496,10 +498,10 @@ class C(A,B):
 
 #Diamond shape inheritance
 
-prigramming ambiguity which one to chose variable when subclass going to class accessing values
+# programming ambiguity which one to chose variable when subclass going to class accessing values
 
-Order : sreach left to right
-        We go parent when all child are consumed
+# Order : search left to right
+#         We go parent when all child are consumed
 
 class A:
   pass
